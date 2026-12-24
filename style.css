@@ -1790,3 +1790,26 @@ body.dark .timeline-dot{
     object-fit: cover;
     display: block;
 }
+
+.certificate-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.certificate-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.certificate-card {
+    text-align: center;
+}
+
+.certificate-card p {
+    line-height: 1.7;
+}
